@@ -1,0 +1,17 @@
+{
+    "name": "leon.c/lg-pdf-splitter",
+    "autoload": {
+        "psr-4": {
+            "LeonC\\LgPdfSplitter\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Leon20200809",
+            "email": "kindlyhearted666@gmail.com"
+        }
+    ],
+    "require": {
+        "setasign/fpdi-fpdf": "^2.3"
+    }
+}
